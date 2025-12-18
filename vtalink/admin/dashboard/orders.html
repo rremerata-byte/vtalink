@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orders - VTA Link</title>
+    <link rel="stylesheet" href="orders.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" fill="url(#gradient)"/>
+                    <path d="M15 15 L20 10 L25 15 L25 20 L30 15 L20 5 L10 15 L15 20 Z" fill="#2196F3"/>
+                    <path d="M10 30 L30 30 L25 25 L15 25 Z" fill="#FFC107"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#2196F3"/>
+                            <stop offset="50%" stop-color="#FFC107"/>
+                            <stop offset="100%" stop-color="#E91E63"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <h1 class="logo-text">VTA LINK PRINTING SERVICES</h1>
+        </div>
+        <nav class="header-nav">
+            <a href="orders.html" class="nav-link">ORDERS</a>
+            <a href="messages.html" class="nav-link">MESSAGES</a>
+            <a href="services.html" class="nav-link">SERVICES</a>
+            <a href="settings.html" class="nav-link">SETTINGS</a>
+            <a href="../login/index.html" class="nav-link">LOG IN</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="user-info">
+                <div class="user-icon">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="30" fill="#D3D3D3"/>
+                        <circle cx="30" cy="22" r="8" fill="#808080"/>
+                        <path d="M15 48 Q15 38, 30 38 Q45 38, 45 48 Z" fill="#808080"/>
+                    </svg>
+                </div>
+                <div class="user-details">
+                    <p class="user-name">Admin</p>
+                    <p class="user-email">admin@vtalink.com</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="index.html" class="sidebar-link">Dashboard</a>
+                <a href="orders.html" class="sidebar-link active">Orders</a>
+                <a href="messages.html" class="sidebar-link">Messages</a>
+                <a href="services.html" class="sidebar-link">Services</a>
+                <a href="settings.html" class="sidebar-link">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="content-wrapper">
+                <!-- Customer Orders Section -->
+                <div class="section-card">
+                    <h2 class="section-title">CUSTOMER ORDERS</h2>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Customer</th>
+                                    <th>Type</th>
+                                    <th>Size/Qty</th>
+                                    <th>Deadline</th>
+                                    <th>Status</th>
+                                    <th>Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>April Saga</td>
+                                    <td>Tarpaulin</td>
+                                    <td>XL/1</td>
+                                    <td>2025-06-01</td>
+                                    <td><span class="status-badge status-pending">Pending</span></td>
+                                    <td>
+                                        <button class="action-btn btn-view">View</button>
+                                        <button class="action-btn btn-start">Start</button>
+                                        <button class="action-btn btn-completed">Completed</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Andrie Besas</td>
+                                    <td>Plaque</td>
+                                    <td>A4/2</td>
+                                    <td>2025-06-05</td>
+                                    <td><span class="status-badge status-process">In Process</span></td>
+                                    <td>
+                                        <button class="action-btn btn-view">View</button>
+                                        <button class="action-btn btn-start">Start</button>
+                                        <button class="action-btn btn-completed">Completed</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Win Baltar</td>
+                                    <td>Full Sublimation</td>
+                                    <td>L/28</td>
+                                    <td>2025-06-05</td>
+                                    <td><span class="status-badge status-completed">Completed</span></td>
+                                    <td>
+                                        <button class="action-btn btn-view">View</button>
+                                        <button class="action-btn btn-start">Start</button>
+                                        <button class="action-btn btn-completed">Completed</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Althea Catabig</td>
+                                    <td>Photo Print</td>
+                                    <td>A4/18</td>
+                                    <td>2025-06-08</td>
+                                    <td><span class="status-badge status-pending">Pending</span></td>
+                                    <td>
+                                        <button class="action-btn btn-view">View</button>
+                                        <button class="action-btn btn-start">Start</button>
+                                        <button class="action-btn btn-completed">Completed</button>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Riesa Dela Cruz</td>
+                                    <td>Stickers</td>
+                                    <td>L/500</td>
+                                    <td>2025-06-10</td>
+                                    <td><span class="status-badge status-pending">Pending</span></td>
+                                    <td>
+                                        <button class="action-btn btn-view">View</button>
+                                        <button class="action-btn btn-start">Start</button>
+                                        <button class="action-btn btn-completed">Completed</button>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+                <!-- Customer Services Section -->
+                <div class="section-card">
+                    <h2 class="section-title">CUSTOMER SERVICES</h2>
+                    <div class="table-container">
+                        <table class="data-table">
+                            <thead>
+                                <tr>
+                                    <th>Customer</th>
+                                    <th>Type</th>
+                                    <th>Orders Details</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>April Saga</td>
+                                    <td>Tarpa</td>
+                                    <td>
+                                        <div class="order-details">
+                                            <p>Order #101-Tarpaulin</p>
+                                            <p>Deadline: 2025-06-02</p>
+                                            <div class="order-actions">
+                                                <button class="service-btn btn-paid">Mark Paid</button>
+                                                <button class="service-btn btn-completed">Completed</button>
+                                                <button class="service-btn btn-preview">Design Preview</button>
+                                                <button class="service-btn btn-close">Close</button>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Andrie Besas</td>
+                                    <td>Plaque</td>
+                                    <td>
+                                        <div class="order-details">
+                                            <p>Quantity: 24</p>
+                                            <p>Price: 200</p>
+                                            <div class="order-actions">
+                                                <button class="service-btn btn-preview">Design Preview</button>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Win Baltar</td>
+                                    <td>Full Subli</td>
+                                    <td>
+                                        <div class="order-details">
+                                            <p>Price: 1200</p>
+                                            <p><span class="status-badge status-pending">Status: Pending</span></p>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Althea Catabig</td>
+                                    <td>Photo Print</td>
+                                    <td>
+                                        <div class="order-details">
+                                            <p>No additional details</p>
+                                        </div>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td>Riesa Dela Cruz</td>
+                                    <td>Stickers</td>
+                                    <td>
+                                        <div class="order-details">
+                                            <p>/ 500</p>
+                                            <p>2025-06-10</p>
+                                            <p><span class="status-badge status-pending">Pending</span></p>
+                                            <div class="order-actions">
+                                                <button class="service-btn btn-view">View</button>
+                                                <button class="service-btn btn-start">Start</button>
+                                                <button class="service-btn btn-completed">Completed</button>
+                                            </div>
+                                        </div>
+                                    </td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="orders.js"></script>
+</body>
+</html>

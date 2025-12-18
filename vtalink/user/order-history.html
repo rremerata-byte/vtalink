@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order History - VTA LINK PRINTING SERVICES</title>
+    <link rel="stylesheet" href="order-history.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <div class="logo-triangle logo-triangle-cyan"></div>
+                <div class="logo-triangle logo-triangle-magenta"></div>
+                <div class="logo-triangle logo-triangle-yellow"></div>
+                <div class="logo-triangle logo-triangle-black"></div>
+                <span class="logo-text">VTA</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="login.html">LOG IN</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="page-header">
+            <h1 class="page-title">Order History</h1>
+            <p class="page-subtitle">View all your past orders</p>
+        </div>
+
+        <div id="orderHistoryContainer" class="order-history-container">
+            <!-- Orders will be loaded here by JavaScript -->
+        </div>
+
+        <div id="emptyState" class="empty-state" style="display: none;">
+            <div class="empty-icon">📦</div>
+            <h2>No Orders Yet</h2>
+            <p>You haven't placed any orders yet.</p>
+            <a href="explore-services.html" class="btn-primary">Browse Services</a>
+        </div>
+    </main>
+
+    <script src="auth.js"></script>
+    <script src="order-history.js"></script>
+</body>
+</html>
+

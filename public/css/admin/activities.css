@@ -1,0 +1,124 @@
+/* Recent Activities Page Styles */
+
+.activities-container {
+    background: linear-gradient(180deg, #FF1493, #FF69B4, #87CEEB, #FFD700);
+    border-radius: 15px;
+    padding: 40px;
+    width: 100%;
+    max-width: 900px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.activities-title {
+    font-size: 32px;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.activities-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.activity-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: rgba(255, 255, 255, 0.1);
+    padding: 20px;
+    border-radius: 12px;
+    transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.activity-item:hover {
+    transform: translateX(5px);
+    background-color: rgba(255, 255, 255, 0.2);
+}
+
+.activity-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.checkmark-icon {
+    background-color: #C8E6C9;
+}
+
+.checkmark-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.clock-icon {
+    background-color: #FFFFFF;
+    border: 2px solid #000000;
+}
+
+.clock-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.payment-icon {
+    background-color: #E3F2FD;
+    border: 2px solid #2196F3;
+}
+
+.payment-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.bag-icon {
+    background-color: #C8E6C9;
+}
+
+.bag-icon svg {
+    width: 28px;
+    height: 28px;
+}
+
+.activity-text {
+    font-size: 18px;
+    color: #000000;
+    margin: 0;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .activities-container {
+        padding: 25px 20px;
+    }
+
+    .activities-title {
+        font-size: 24px;
+        margin-bottom: 30px;
+    }
+
+    .activity-item {
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .activity-icon {
+        width: 40px;
+        height: 40px;
+    }
+
+    .activity-text {
+        font-size: 16px;
+    }
+}
+

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings - VTA Link</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="settings.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" fill="url(#gradient)"/>
+                    <path d="M15 15 L20 10 L25 15 L25 20 L30 15 L20 5 L10 15 L15 20 Z" fill="#2196F3"/>
+                    <path d="M10 30 L30 30 L25 25 L15 25 Z" fill="#FFC107"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#2196F3"/>
+                            <stop offset="50%" stop-color="#FFC107"/>
+                            <stop offset="100%" stop-color="#E91E63"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <h1 class="logo-text">VTA LINK PRINTING SERVICES</h1>
+        </div>
+        <nav class="header-nav">
+            <a href="orders.html" class="nav-link">ORDERS</a>
+            <a href="messages.html" class="nav-link">MESSAGES</a>
+            <a href="services.html" class="nav-link">SERVICES</a>
+            <a href="activities.html" class="nav-link">ACTIVITIES</a>
+            <a href="settings.html" class="nav-link">SETTINGS</a>
+            <a href="../logout.html" class="nav-link">LOG OUT</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="user-info">
+                <div class="user-icon">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="30" fill="#D3D3D3"/>
+                        <circle cx="30" cy="22" r="8" fill="#808080"/>
+                        <path d="M15 48 Q15 38, 30 38 Q45 38, 45 48 Z" fill="#808080"/>
+                    </svg>
+                </div>
+                <div class="user-details">
+                    <p class="user-name">Admin</p>
+                    <p class="user-email">admin@vtalink.com</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="index.html" class="sidebar-link">Dashboard</a>
+                <a href="orders.html" class="sidebar-link">Orders</a>
+                <a href="messages.html" class="sidebar-link">Messages</a>
+                <a href="services.html" class="sidebar-link">Services</a>
+                <a href="activities.html" class="sidebar-link">Recent Activities</a>
+                <a href="settings.html" class="sidebar-link active">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="settings-container">
+                <h2 class="settings-title">SETTINGS</h2>
+                
+                <div class="settings-section">
+                    <h3 class="section-title">Account Settings</h3>
+                    <div class="settings-item">
+                        <label>Email</label>
+                        <input type="email" value="admin@vtalink.com" class="settings-input">
+                    </div>
+                    <div class="settings-item">
+                        <label>Password</label>
+                        <input type="password" value="••••••••" class="settings-input">
+                    </div>
+                    <div class="settings-item">
+                        <label>Display Name</label>
+                        <input type="text" value="Admin" class="settings-input">
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3 class="section-title">Notification Settings</h3>
+                    <div class="settings-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" checked>
+                            <span>Email notifications for new orders</span>
+                        </label>
+                    </div>
+                    <div class="settings-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox" checked>
+                            <span>Email notifications for messages</span>
+                        </label>
+                    </div>
+                    <div class="settings-item">
+                        <label class="checkbox-label">
+                            <input type="checkbox">
+                            <span>Desktop notifications</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="settings-section">
+                    <h3 class="section-title">General Settings</h3>
+                    <div class="settings-item">
+                        <label>Timezone</label>
+                        <select class="settings-select">
+                            <option>UTC-8 (Pacific Time)</option>
+                            <option>UTC-5 (Eastern Time)</option>
+                            <option>UTC+0 (GMT)</option>
+                            <option>UTC+8 (Philippine Time)</option>
+                        </select>
+                    </div>
+                    <div class="settings-item">
+                        <label>Language</label>
+                        <select class="settings-select">
+                            <option>English</option>
+                            <option>Spanish</option>
+                            <option>French</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="settings-actions">
+                    <button class="btn-save">Save Changes</button>
+                    <button class="btn-cancel">Cancel</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="settings.js"></script>
+</body>
+</html>
+

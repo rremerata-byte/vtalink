@@ -1,0 +1,376 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    overflow-x: hidden;
+}
+
+/* Header Section */
+.header-container {
+    position: relative;
+}
+
+.pink-strip {
+    width: 100%;
+    height: 15px;
+    background-color: #E94E9F;
+}
+
+.header {
+    background: #cfd9dd;
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 100px;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    position: relative;
+    background: white;
+    border: 2px solid black;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-diamond {
+    width: 60px;
+    height: 60px;
+    position: relative;
+    transform: rotate(45deg);
+}
+
+.logo-triangle {
+    position: absolute;
+    width: 0;
+    height: 0;
+    z-index: 1;
+}
+
+.triangle-top {
+    top: 0;
+    left: 50%;
+    margin-left: -30px;
+    border-left: 30px solid transparent;
+    border-right: 30px solid transparent;
+    border-bottom: 30px solid #007bff;
+}
+
+.triangle-bottom {
+    bottom: 0;
+    left: 50%;
+    margin-left: -30px;
+    border-left: 30px solid transparent;
+    border-right: 30px solid transparent;
+    border-top: 30px solid #E94E9F;
+}
+
+.triangle-left {
+    left: 0;
+    top: 50%;
+    margin-top: -30px;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-right: 30px solid #00FFFF;
+}
+
+.triangle-right {
+    right: 0;
+    top: 50%;
+    margin-top: -30px;
+    border-top: 30px solid transparent;
+    border-bottom: 30px solid transparent;
+    border-left: 30px solid #FFD700;
+}
+
+.logo-letters {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+}
+
+.company-name {
+    font-size: 18px;
+    font-weight: 600;
+    color: #333333;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s ease;
+    cursor: pointer;
+}
+
+.nav-links a:hover {
+    color: #E94E9F;
+}
+
+.nav-links a.active {
+    color: #E94E9F;
+}
+
+/* Main Content */
+.main-content {
+    background: linear-gradient(to bottom, 
+        #ea2083,
+        #c0deec,
+        #fffafa,
+        #ffda1d
+    );
+    padding: 60px 40px;
+    min-height: calc(100vh - 115px);
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+}
+
+.contact-container {
+    max-width: 900px;
+    width: 100%;
+}
+
+.contact-title {
+    font-size: 42px;
+    font-weight: bold;
+    color: #333333;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.title-underline {
+    width: 100px;
+    height: 4px;
+    background-color: #E94E9F;
+    margin: 0 auto 40px;
+}
+
+.contact-info-section {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 15px;
+    padding: 10px 0;
+}
+
+.contact-icon {
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    color: #333333;
+    margin-top: 2px;
+}
+
+.contact-icon svg {
+    width: 100%;
+    height: 100%;
+}
+
+.contact-text {
+    font-size: 16px;
+    color: #333333;
+    line-height: 1.6;
+    flex: 1;
+}
+
+/* Logo Overlay */
+.logo-overlay {
+    position: absolute;
+    top: 50%;
+    right: 10%;
+    transform: translateY(-50%);
+    opacity: 0.3;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.overlay-diamond {
+    width: 300px;
+    height: 300px;
+    position: relative;
+}
+
+.diamond-shape {
+    width: 100%;
+    height: 100%;
+    border: 8px solid #333333;
+    border-radius: 0;
+    transform: rotate(45deg);
+    background: linear-gradient(135deg, 
+        rgba(138, 43, 226, 0.3) 0%,
+        rgba(255, 20, 147, 0.3) 50%,
+        rgba(255, 165, 0, 0.3) 100%
+    );
+    position: relative;
+    overflow: hidden;
+}
+
+.diamond-shape::before {
+    content: 'VT';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 80px;
+    font-weight: bold;
+    color: rgba(51, 51, 51, 0.4);
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 10px;
+}
+
+/* Floating Contact Button */
+.floating-contact-btn {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background: #ea2083;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(234, 32, 131, 0.4);
+    z-index: 1000;
+    transition: all 0.3s ease;
+    animation: pulse 2s infinite;
+}
+
+.floating-contact-btn:hover {
+    background: #c91a6f;
+    transform: scale(1.1);
+    box-shadow: 0 6px 20px rgba(234, 32, 131, 0.6);
+}
+
+@keyframes pulse {
+    0%, 100% {
+        box-shadow: 0 4px 12px rgba(234, 32, 131, 0.4);
+    }
+    50% {
+        box-shadow: 0 4px 20px rgba(234, 32, 131, 0.6);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .header {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 20px;
+    }
+
+    .logo-section {
+        margin-bottom: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .main-content {
+        padding: 40px 20px;
+    }
+
+    .contact-title {
+        font-size: 32px;
+        margin-bottom: 15px;
+    }
+
+    .contact-info-section {
+        padding: 30px 20px;
+    }
+
+    .contact-item {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .contact-icon {
+        margin-top: 0;
+    }
+
+    .logo-overlay {
+        right: 5%;
+        opacity: 0.2;
+    }
+
+    .overlay-diamond {
+        width: 200px;
+        height: 200px;
+    }
+
+    .diamond-shape::before {
+        font-size: 50px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-title {
+        font-size: 28px;
+    }
+
+    .contact-text {
+        font-size: 14px;
+    }
+
+    .contact-info-section {
+        padding: 25px 15px;
+    }
+
+    .overlay-diamond {
+        width: 150px;
+        height: 150px;
+    }
+
+    .diamond-shape::before {
+        font-size: 35px;
+    }
+}

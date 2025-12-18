@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - VTA LINK PRINTING SERVICES</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: #333333;
+            overflow-x: hidden;
+        }
+
+        /* Header Section */
+        .header-container {
+            position: relative;
+        }
+
+        .pink-strip {
+            width: 100%;
+            height: 15px;
+            background-color: #E94E9F;
+        }
+
+        .header {
+            background: linear-gradient(to right, #E0F2F7, #F0F8FF);
+            padding: 20px 40px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            height: 100px;
+        }
+
+        .logo-section {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            position: relative;
+            background: white;
+            border: 2px solid black;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .logo-diamond {
+            width: 60px;
+            height: 60px;
+            position: relative;
+            transform: rotate(45deg);
+        }
+
+        .logo-triangle {
+            position: absolute;
+            width: 0;
+            height: 0;
+            z-index: 1;
+        }
+
+        .triangle-top {
+            top: 0;
+            left: 50%;
+            margin-left: -30px;
+            border-left: 30px solid transparent;
+            border-right: 30px solid transparent;
+            border-bottom: 30px solid #007bff;
+        }
+
+        .triangle-bottom {
+            bottom: 0;
+            left: 50%;
+            margin-left: -30px;
+            border-left: 30px solid transparent;
+            border-right: 30px solid transparent;
+            border-top: 30px solid #E94E9F;
+        }
+
+        .triangle-left {
+            left: 0;
+            top: 50%;
+            margin-top: -30px;
+            border-top: 30px solid transparent;
+            border-bottom: 30px solid transparent;
+            border-right: 30px solid #00FFFF;
+        }
+
+        .triangle-right {
+            right: 0;
+            top: 50%;
+            margin-top: -30px;
+            border-top: 30px solid transparent;
+            border-bottom: 30px solid transparent;
+            border-left: 30px solid #FFD700;
+        }
+
+        .logo-letters {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-45deg);
+            font-size: 24px;
+            font-weight: bold;
+            color: white;
+            z-index: 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 2px;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.3);
+        }
+
+        .company-name {
+            font-size: 18px;
+            font-weight: 600;
+            color: #333333;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #333333;
+            font-size: 14px;
+            font-weight: 500;
+            transition: color 0.3s ease;
+            cursor: pointer;
+        }
+
+        .nav-links a:hover {
+            color: #E94E9F;
+        }
+
+        .nav-links a.active {
+            color: #E94E9F;
+        }
+
+        /* Main Content Area */
+        .main-content {
+            background: linear-gradient(to bottom, #FFE55C, #F0F8FF);
+            min-height: calc(100vh - 115px);
+            padding: 80px 40px;
+        }
+
+        .section-title {
+            font-size: 42px;
+            font-weight: bold;
+            color: #333333;
+            margin-bottom: 50px;
+            text-align: center;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 4px;
+            background-color: #E94E9F;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid #E94E9F;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 12px rgba(0, 0, 0, 0.15);
+        }
+
+        .service-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .service-title {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333333;
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        .service-description {
+            font-size: 16px;
+            line-height: 1.6;
+            color: #555555;
+            text-align: center;
+        }
+
+        .service-card.featured {
+            border-top-color: #007bff;
+            background: linear-gradient(135deg, #f8f9fa 0%, #ffffff 100%);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .header {
+                flex-direction: column;
+                height: auto;
+                padding: 15px 20px;
+            }
+
+            .logo-section {
+                margin-bottom: 15px;
+            }
+
+            .nav-links {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .main-content {
+                padding: 60px 20px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="pink-strip"></div>
+        <header class="header">
+            <div class="logo-section">
+                <div class="logo">
+                    <div class="logo-diamond">
+                        <div class="logo-triangle triangle-top"></div>
+                        <div class="logo-triangle triangle-bottom"></div>
+                        <div class="logo-triangle triangle-left"></div>
+                        <div class="logo-triangle triangle-right"></div>
+                        <div class="logo-letters">VTA</div>
+                    </div>
+                </div>
+                <div class="company-name">VTA LINK PRINTING SERVICES</div>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="services.html" class="active">SERVICES</a></li>
+                    <li><a href="login.html">LOG IN</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <main class="main-content">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card featured">
+                <div class="service-icon">🎨</div>
+                <h3 class="service-title">Tarpaulin/Canvas Printing</h3>
+                <p class="service-description">
+                    High-quality tarpaulin and canvas printing for banners, outdoor signage, and promotional materials. 
+                    Durable, weather-resistant prints perfect for events, advertising, and construction sites. 
+                    Available in various sizes and finishes.
+                </p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏆</div>
+                <h3 class="service-title">Plaques</h3>
+                <p class="service-description">
+                    Custom-designed plaques for awards, recognition, memorials, and commemorative purposes. 
+                    Available in various materials including wood, metal, acrylic, and marble. 
+                    Professional engraving and printing services for lasting impressions.
+                </p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📸</div>
+                <h3 class="service-title">Photo Print</h3>
+                <p class="service-description">
+                    High-quality photo printing in various sizes and formats. From small prints to large 
+                    canvas prints, we ensure your memories are preserved with exceptional clarity and color accuracy. 
+                    Professional photo finishing and mounting options available.
+                </p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🏷️</div>
+                <h3 class="service-title">Stickers</h3>
+                <p class="service-description">
+                    Custom sticker printing for branding, promotions, and personal use. Available in various 
+                    shapes, sizes, and finishes including vinyl, paper, and waterproof materials. 
+                    Perfect for product labels, bumper stickers, and custom designs.
+                </p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">👕</div>
+                <h3 class="service-title">Full Sublimation</h3>
+                <p class="service-description">
+                    Complete sublimation printing services for fabrics, mugs, mousepads, and promotional items. 
+                    Vibrant, long-lasting prints that won't fade or crack. Perfect for custom apparel, 
+                    team uniforms, and personalized merchandise.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        // Add hover effect to logo
+        const logo = document.querySelector('.logo');
+        if (logo) {
+            logo.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.05)';
+                this.style.transition = 'transform 0.3s ease';
+            });
+            
+            logo.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+            });
+        }
+
+        // Add animation on page load
+        window.addEventListener('load', function() {
+            const serviceCards = document.querySelectorAll('.service-card');
+            
+            serviceCards.forEach((card, index) => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(30px)';
+                card.style.transition = `opacity 0.8s ease ${index * 0.1}s, transform 0.8s ease ${index * 0.1}s`;
+                
+                setTimeout(() => {
+                    card.style.opacity = '1';
+                    card.style.transform = 'translateY(0)';
+                }, 100 + (index * 100));
+            });
+        });
+    </script>
+    <script src="auth.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,207 @@
+/* Orders Page Specific Styles */
+
+/* Table Container */
+.table-container {
+    overflow-x: auto;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+.data-table thead {
+    background-color: #FFFFFF;
+}
+
+.data-table th {
+    padding: 15px;
+    text-align: left;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #E0E0E0;
+    white-space: nowrap;
+}
+
+.data-table td {
+    padding: 15px;
+    border-bottom: 1px solid #F0F0F0;
+    color: #333;
+}
+
+.data-table tbody tr:nth-child(even) {
+    background-color: #F9F9F9;
+}
+
+.data-table tbody tr:nth-child(odd) {
+    background-color: #FFFFFF;
+}
+
+.data-table tbody tr:hover {
+    background-color: #FFF9E6;
+}
+
+/* Status Badges */
+.status-badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+.status-pending {
+    background-color: #ADD8E6;
+    color: #000000;
+}
+
+.status-process {
+    background-color: #DDA0DD;
+    color: #000000;
+}
+
+.status-completed {
+    background-color: #90EE90;
+    color: #000000;
+}
+
+/* Action Buttons */
+.action-btn, .service-btn {
+    padding: 6px 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 500;
+    margin: 0 3px;
+    transition: all 0.3s ease;
+}
+
+.btn-view {
+    background-color: #2196F3;
+    color: #FFFFFF;
+}
+
+.btn-view:hover {
+    background-color: #1976D2;
+}
+
+.btn-start {
+    background-color: #FFC436;
+    color: #000000;
+}
+
+.btn-start:hover {
+    background-color: #FFB300;
+}
+
+.btn-completed {
+    background-color: #90EE90;
+    color: #000000;
+}
+
+.btn-completed:hover {
+    background-color: #7CCD7C;
+}
+
+.btn-paid {
+    background-color: #90EE90;
+    color: #000000;
+}
+
+.btn-paid:hover {
+    background-color: #7CCD7C;
+}
+
+.btn-preview {
+    background-color: #2196F3;
+    color: #FFFFFF;
+}
+
+.btn-preview:hover {
+    background-color: #1976D2;
+}
+
+.btn-close {
+    background-color: #FF4444;
+    color: #FFFFFF;
+}
+
+.btn-close:hover {
+    background-color: #CC0000;
+}
+
+/* Order Details */
+.order-details {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.order-details p {
+    margin: 0;
+    color: #333;
+    font-size: 14px;
+}
+
+.order-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .header-nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    
+    .container {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+    }
+    
+    .sidebar-nav {
+        flex-direction: row;
+        overflow-x: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 16px;
+    }
+    
+    .main-content {
+        padding: 10px;
+    }
+    
+    .section-card {
+        padding: 15px;
+    }
+    
+    .data-table {
+        font-size: 12px;
+    }
+    
+    .data-table th,
+    .data-table td {
+        padding: 10px 8px;
+    }
+    
+    .action-btn, .service-btn {
+        font-size: 11px;
+        padding: 4px 8px;
+    }
+}

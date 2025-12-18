@@ -1,0 +1,321 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333333;
+    overflow-x: hidden;
+    min-height: 100vh;
+    background: linear-gradient(to bottom, #ea2083, #c0deec, #fffafa, #ffda1d);
+}
+
+/* Header Section */
+.header-container {
+    position: relative;
+    width: 100%;
+    background-color: #e0e0e0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    z-index: 100;
+    border-radius: 0 0 0 20px;
+}
+
+.header {
+    padding: 20px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.logo-section {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    width: 60px;
+    height: 60px;
+    position: relative;
+    background: white;
+    border: 2px solid #333333;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.logo-diamond {
+    width: 50px;
+    height: 50px;
+    position: relative;
+    transform: rotate(45deg);
+}
+
+.logo-triangle {
+    position: absolute;
+    width: 0;
+    height: 0;
+    z-index: 1;
+}
+
+.triangle-top {
+    top: 0;
+    left: 50%;
+    margin-left: -25px;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-bottom: 25px solid #E94E9F;
+}
+
+.triangle-bottom {
+    bottom: 0;
+    left: 50%;
+    margin-left: -25px;
+    border-left: 25px solid transparent;
+    border-right: 25px solid transparent;
+    border-top: 25px solid #FFD700;
+}
+
+.triangle-left {
+    left: 0;
+    top: 50%;
+    margin-top: -25px;
+    border-top: 25px solid transparent;
+    border-bottom: 25px solid transparent;
+    border-right: 25px solid #00FFFF;
+}
+
+.triangle-right {
+    right: 0;
+    top: 50%;
+    margin-top: -25px;
+    border-top: 25px solid transparent;
+    border-bottom: 25px solid transparent;
+    border-left: 25px solid #333333;
+}
+
+.logo-letters {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 18px;
+    font-weight: bold;
+    color: #333333;
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+}
+
+.page-title {
+    font-size: 24px;
+    font-weight: bold;
+    color: #333333;
+    font-family: Arial, Helvetica, sans-serif;
+    white-space: nowrap;
+}
+
+/* Main Content */
+.main-content {
+    position: relative;
+    min-height: calc(100vh - 100px);
+    padding: 60px 40px;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #ea2083, #c0deec, #fffafa, #ffda1d);
+}
+
+/* Background with blurred jersey */
+.main-content::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom, #ea2083, #c0deec, #fffafa, #ffda1d);
+    z-index: -1;
+}
+
+/* Products Container */
+.products-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto 40px;
+    flex-wrap: wrap;
+}
+
+.products-column {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.left-column {
+    align-items: flex-end;
+}
+
+.right-column {
+    align-items: flex-start;
+}
+
+/* Product Button */
+.product-button {
+    background-color: rgba(240, 240, 240, 0.9);
+    border-radius: 25px;
+    padding: 18px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-width: 280px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(5px);
+}
+
+.product-button:hover {
+    background-color: rgba(250, 250, 250, 0.95);
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+.product-text {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333333;
+    font-style: italic;
+    font-family: Arial, Helvetica, sans-serif;
+    flex-grow: 1;
+    text-align: center;
+}
+
+/* Plus Icon */
+.plus-icon {
+    width: 28px;
+    height: 28px;
+    border: 2px solid #333333;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    font-weight: bold;
+    color: #333333;
+    background-color: rgba(220, 220, 220, 0.8);
+    line-height: 1;
+    transition: all 0.3s ease;
+    flex-shrink: 0;
+    margin-left: 15px;
+}
+
+.product-button:hover .plus-icon {
+    background-color: #333333;
+    color: white;
+    transform: rotate(90deg);
+}
+
+/* Bottom Button Container */
+.bottom-button-container {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+}
+
+.bottom-button-container .product-button {
+    min-width: 300px;
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .products-container {
+        gap: 40px;
+    }
+
+    .product-button {
+        min-width: 250px;
+    }
+}
+
+@media (max-width: 768px) {
+    .header {
+        padding: 15px 20px;
+    }
+
+    .page-title {
+        font-size: 20px;
+    }
+
+    .main-content {
+        padding: 40px 20px;
+    }
+
+    .products-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .left-column,
+    .right-column {
+        align-items: center;
+        width: 100%;
+    }
+
+    .product-button {
+        min-width: 100%;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .bottom-button-container .product-button {
+        min-width: 100%;
+        max-width: 400px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .logo-section {
+        width: 100%;
+        justify-content: flex-start;
+    }
+
+    .page-title {
+        font-size: 18px;
+        white-space: normal;
+    }
+
+    .product-button {
+        padding: 15px 25px;
+    }
+
+    .product-text {
+        font-size: 16px;
+    }
+
+    .plus-icon {
+        width: 24px;
+        height: 24px;
+        font-size: 18px;
+    }
+}
+

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Request - VTA LINK PRINTING SERVICES</title>
+    <link rel="stylesheet" href="order-form.css">
+</head>
+<body>
+    <header class="order-form-header">
+        <div class="header-content">
+            <a href="explore-services.html" class="back-to-services">← Back to Services</a>
+            <div class="header-links">
+                <a href="contact.html" class="contact-link-header">📞 Contact</a>
+                <a href="order-history.html" class="view-history-link">📦 View Order History</a>
+                <a href="logout.html" class="logout-link-header" id="logoutBtnHeader" style="display: none;">🚪 Logout</a>
+            </div>
+        </div>
+    </header>
+    <main class="main-content">
+        <div class="header-section">
+            <h1 class="page-title">Complete Your Order</h1>
+            <p class="page-subtitle">Review your selections and provide your contact information</p>
+        </div>
+
+        <div class="order-summary-section">
+            <h2 class="section-title">Order Summary</h2>
+            <div id="orderSummary" class="order-summary">
+                <!-- Summary will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <div class="form-section">
+            <h2 class="section-title">Contact Information</h2>
+            <form id="orderForm" class="order-form">
+                <div class="form-group">
+                    <label for="customerName">Full Name *</label>
+                    <input type="text" id="customerName" name="name" required placeholder="Enter your full name">
+                </div>
+
+                <div class="form-group">
+                    <label for="customerEmail">Email Address *</label>
+                    <input type="email" id="customerEmail" name="email" required placeholder="Enter your email address">
+                </div>
+
+                <div class="form-group">
+                    <label for="customerPhone">Phone Number *</label>
+                    <input type="tel" id="customerPhone" name="phone" required placeholder="Enter your phone number">
+                </div>
+
+                <div class="form-group">
+                    <label for="quantity">Quantity *</label>
+                    <input type="number" id="quantity" name="quantity" required min="1" placeholder="Enter quantity" value="1">
+                </div>
+
+                <div class="form-group">
+                    <label for="additionalNotes">Additional Notes / Special Instructions</label>
+                    <textarea id="additionalNotes" name="notes" rows="4" placeholder="Any special instructions or additional details..."></textarea>
+                </div>
+
+                <div class="form-actions">
+                    <button type="button" onclick="goBackToAddMore()" class="btn-secondary">← Back to Add More Items</button>
+                    <button type="submit" class="btn-primary">Submit Order</button>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="order-form.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,171 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(180deg, #FF1493, #FF69B4, #87CEEB, #FFD700);
+}
+
+.logout-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.admin-title {
+    font-size: 48px;
+    font-weight: bold;
+    color: #000000;
+    text-align: center;
+    margin-bottom: 40px;
+    font-family: sans-serif;
+    letter-spacing: 2px;
+}
+
+.logout-card {
+    background-color: #FFFFFF;
+    border-radius: 15px;
+    padding: 40px;
+    width: 90%;
+    max-width: 400px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+
+.logout-button {
+    width: 100%;
+    padding: 18px;
+    border-radius: 15px;
+    border: none;
+    background-color: #FFD700;
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.logout-button:hover {
+    background-color: #FFC107;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+.logout-button:active {
+    transform: translateY(0);
+}
+
+.confirmation-buttons {
+    display: flex;
+    gap: 20px;
+    width: 100%;
+    justify-content: center;
+}
+
+.confirm-btn {
+    flex: 1;
+    max-width: 150px;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: #B0BEC5;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.confirm-btn:hover {
+    background-color: #90A4AE;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(176, 190, 197, 0.4);
+}
+
+.confirm-btn:active {
+    transform: translateY(0);
+}
+
+.confirm-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.logout-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* Animations */
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+@keyframes fadeOut {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
+
+@keyframes slideOut {
+    from {
+        opacity: 1;
+        transform: translateX(0);
+    }
+    to {
+        opacity: 0;
+        transform: translateX(-100px);
+    }
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .admin-title {
+        font-size: 36px;
+        margin-bottom: 30px;
+    }
+
+    .logout-card {
+        padding: 30px 20px;
+    }
+
+    .logout-button {
+        padding: 15px;
+        font-size: 16px;
+    }
+
+    .confirm-btn {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+

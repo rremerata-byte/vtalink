@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages - VTA Link</title>
+    <link rel="stylesheet" href="messages.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" fill="url(#gradient)"/>
+                    <path d="M15 15 L20 10 L25 15 L25 20 L30 15 L20 5 L10 15 L15 20 Z" fill="#2196F3"/>
+                    <path d="M10 30 L30 30 L25 25 L15 25 Z" fill="#FFC107"/>
+                    <defs>
+                        <linearGradient id="gradient" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#2196F3"/>
+                            <stop offset="50%" stop-color="#FFC107"/>
+                            <stop offset="100%" stop-color="#E91E63"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <h1 class="logo-text">VTA LINK PRINTING SERVICES</h1>
+        </div>
+        <nav class="header-nav">
+            <a href="orders.html" class="nav-link">ORDERS</a>
+            <a href="messages.html" class="nav-link">MESSAGES</a>
+            <a href="services.html" class="nav-link">SERVICES</a>
+            <a href="settings.html" class="nav-link">SETTINGS</a>
+            <a href="../login/index.html" class="nav-link">LOG IN</a>
+        </nav>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="user-info">
+                <div class="user-icon">
+                    <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="30" cy="30" r="30" fill="#D3D3D3"/>
+                        <circle cx="30" cy="22" r="8" fill="#808080"/>
+                        <path d="M15 48 Q15 38, 30 38 Q45 38, 45 48 Z" fill="#808080"/>
+                    </svg>
+                </div>
+                <div class="user-details">
+                    <p class="user-name">Admin</p>
+                    <p class="user-email">admin@vtalink.com</p>
+                </div>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="index.html" class="sidebar-link">Dashboard</a>
+                <a href="orders.html" class="sidebar-link">Orders</a>
+                <a href="messages.html" class="sidebar-link active">Messages</a>
+                <a href="services.html" class="sidebar-link">Services</a>
+                <a href="settings.html" class="sidebar-link">Settings</a>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <div class="messages-container">
+                <h2 class="messages-title">CUSTOMER MESSAGES</h2>
+                
+                <div class="messages-list">
+                    <!-- Message 1 -->
+                    <div class="message-entry">
+                        <div class="message-header">
+                            <h3 class="customer-name">April Saga</h3>
+                            <span class="timestamp">2h ago</span>
+                        </div>
+                        <div class="message-bubble">
+                            <p>Can I update my tarpaulin design before printing?</p>
+                        </div>
+                    </div>
+
+                    <!-- Message 2 -->
+                    <div class="message-entry">
+                        <div class="message-header">
+                            <h3 class="customer-name">Andrie Besas</h3>
+                            <span class="timestamp">5h ago</span>
+                        </div>
+                        <div class="message-bubble">
+                            <p>Is the plaque ready for pickup?</p>
+                        </div>
+                    </div>
+
+                    <!-- Message 3 -->
+                    <div class="message-entry">
+                        <div class="message-header">
+                            <h3 class="customer-name">Win Baltar</h3>
+                            <span class="timestamp">1d ago</span>
+                        </div>
+                        <div class="message-bubble">
+                            <p>Can i add a border to my photo prints?</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="messages.js"></script>
+</body>
+</html>
